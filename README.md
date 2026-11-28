@@ -1,4 +1,4 @@
-## Hi, I build web applications in Ruby.
+## Ruby developer, remote since 2016.
 
 Rails is the framework I've used the most, but I care more about understanding the problem than about the tool. I've worked remotely for European companies since 2016.
 
